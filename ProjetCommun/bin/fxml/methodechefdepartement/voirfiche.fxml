@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<ScrollPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="Controleur.methodechefdepartement.VoirFicheControleur"
+            fitToWidth="true">
+    <VBox fx:id="contenuFiche" spacing="20" style="-fx-padding: 20;"/>
+</ScrollPane>

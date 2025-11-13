@@ -1,0 +1,4 @@
+id;contenu;date;valide;cours_id;titre;heure
+1;Chapitre 1;19/07/2025;0;1;Seance1;10h-12h
+2;JDBC;23/09/2023;0;2;Seance1;08h-13h
+3;NMAP;11/01/2024;0;3;Seance1;15h-18h

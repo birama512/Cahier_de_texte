@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="Controleur.methodechefdepartement.AssignerCoursControleur"
+      alignment="CENTER" spacing="10" style="-fx-padding: 20;">
+    <Label text="Assigner un Cours à un Enseignant" style="-fx-font-size: 18px;"/> 
+    <ComboBox fx:id="enseignantComboBox" promptText="Choisir un enseignant" style="-fx-font-size:15px;"/>
+    <TextField fx:id="titreCoursField" promptText="Titre du cours" maxWidth="300" style="-fx-font-size:15px;"/>
+    <TextField fx:id="descriptionCoursField" promptText="Description du cours" maxWidth="300" style="-fx-font-size:15px;"/>  
+    <Button text="Assigner le cours" onAction="#assignerCours" style="-fx-background-color: #3f51b5; -fx-text-fill: white; -fx-background-radius: 6px;  -fx-font-weight: bold; -fx-cursor: hand; -fx-pref-width: 150; -fx-padding: 8 0;"/>
+    <Label fx:id="messageLabel" />
+    <TableView fx:id="tableCours" prefHeight="300" prefWidth="600" style="-fx-font-size:15px;">
+    <columns>
+        <TableColumn fx:id="colTitre" text="Titre"/>
+        <TableColumn fx:id="colDescription" text="Description"/>
+        <TableColumn fx:id="colEnseignant" text="Enseignant"/>
+        <TableColumn fx:id="actionCol" text="Action"/>
+    </columns>
+</TableView>
+</VBox>

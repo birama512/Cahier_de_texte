@@ -1,0 +1,4 @@
+id;prenom;nom;email;motDePasse;role
+1;birama lamine;sow;blamine.sow@univ-thies.sn;birama2004;enseignant
+2;abdoulaye;diallo;abdoulaye.diallo@univ-thies.sn;abdoulaye2025;chef_departement
+3;mbene;diagne;mbene.diagne@univ-thies.sn;mbene2025;responsable

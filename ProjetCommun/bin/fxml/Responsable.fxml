@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="Controleur.ResponsableControleur">
+
+    <top>
+        <HBox alignment="TOP_LEFT" style="-fx-padding: 0 10 10 10;">
+            <MenuBar style="-fx-background-color: #3f51b5;  -fx-background-radius: 6px;  -fx-font-weight: bold; -fx-cursor: hand; -fx-pref-width: 100; ">
+               <Menu text="Compte" style="-fx-font-size:15px;">
+                   <MenuItem text="Modifier mes infos" onAction="#ouvrirFenetreModifierInfos"/>
+                   <MenuItem text="Changer mot de passe" onAction="#ouvrirFenetreModifierMotDePasse"/>
+                   <MenuItem text="Se déconnecter" onAction="#seDeconnecter"/>
+               </Menu>
+            </MenuBar>
+            </HBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tableSeances" prefHeight="400" prefWidth="600" style="-fx-font-size:15px;">
+            <columns>
+                <TableColumn fx:id="colCours" text="Cours" prefWidth="250"/>
+                <TableColumn fx:id="colTitre" text="Titre" prefWidth="150"/>
+                <TableColumn fx:id="colDate" text="Date" prefWidth="150"/>
+                <TableColumn fx:id="colHeure" text="Heure" prefWidth="150"/>
+                <TableColumn fx:id="colContenu" text="Contenu" prefWidth="350"/>
+                <TableColumn fx:id="colValide" text="Validé" prefWidth="75"/>
+                <TableColumn fx:id="colAction" text="Action" prefWidth="150"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER" spacing="10" style="-fx-padding: 10 10 10 10;">
+            <Button text="Valider la séance sélectionnée" onAction="#ValiderSeance"/>
+            <Label fx:id="messageLabel"/>
+        </HBox>
+    </bottom>
+</BorderPane>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.cell.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="Controleur.EnseignantControleur">
+    <top>
+        <MenuBar>
+            <Menu text="Compte" style="-fx-background-color: #3f51b5;  -fx-background-radius: 6px;  -fx-font-weight: bold; -fx-cursor: hand; -fx-pref-width: 65;">
+                <MenuItem text="Modifier mes informations" onAction="#ModifierInfos" style="-fx-font-size:15px;"/>
+                <MenuItem text="Changer mot de passe" onAction="#ChangerMotDePasse" style="-fx-font-size:15px;"/>
+                <MenuItem text="Se déconnecter" onAction="#SeDeconnecter" style="-fx-font-size:15px;"/>
+            </Menu>
+        </MenuBar>
+    </top>
+
+    <center>
+        <VBox spacing="15" style="-fx-padding: 20;">
+            <Label text="Bienvenue, Enseignant !" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+            <Label text="Mes cours assignés :" style="-fx-font-size: 12px; -fx-font-weight: bold;"/>
+            <TableView fx:id="tableCours" maxHeight="150" style="-fx-font-size:15px;">
+                <columns>
+                    <TableColumn fx:id="colTitre" text="Titre" prefWidth="250"/>
+                    <TableColumn fx:id="colDescription" text="Description" prefWidth="1000"/>
+                </columns>
+            </TableView>
+
+            <Separator/>
+
+            <HBox spacing="30" alignment="TOP_LEFT">
+                <VBox spacing="10"  style="-fx-padding: 0 0 0 20;">
+                    <Label text="Ajouter une séance :" style="-fx-font-size: 12px; -fx-font-weight: bold;"/>
+                    <TextField fx:id="titreSeanceField" promptText="Titre de la séance" maxWidth="250" style="-fx-font-size:15px;"/>
+                    <TextField fx:id="heureSeanceField" promptText="Heure (ex: 10h-12h)" maxWidth="250" style="-fx-font-size:15px;"/>
+                    <DatePicker fx:id="dateSeancePicker" promptText="Date" maxWidth="250" style="-fx-font-size:15px;"/>
+                    <TextArea fx:id="contenuSeanceArea" promptText="Contenu de la séance" prefRowCount="4" maxWidth="250" style="-fx-font-size:12px;"/>
+                    <Label fx:id="messageLabel" textFill="red"/>
+                    <Button text="Ajouter Séance" onAction="#AjouterSeance" maxWidth="250" style="-fx-background-color: #3f51b5; -fx-text-fill: white;"/>
+                    <Button text="Supprimer Séance" onAction="#SupprimerSeance" maxWidth="250" style="-fx-background-color: #3f51b5; -fx-text-fill: white;"/>
+                </VBox>
+
+                <VBox spacing="10" style="-fx-padding: 0 0 0 20;">
+                    <Label text="Mes séances ajoutées :" style="-fx-font-size: 12px; -fx-font-weight: bold;"/>
+                    <TableView fx:id="tableSeances" maxHeight="250" maxWidth="1000" style="-fx-font-size:15px;">
+                        <columns>
+                            <TableColumn fx:id="colCoursSeance" text="Cours" prefWidth="200"/>
+                            <TableColumn fx:id="colTitreSeance" text="Titre" prefWidth="150"/>
+                            <TableColumn fx:id="colDateSeance" text="Date" prefWidth="100"/>
+                            <TableColumn fx:id="colHeureSeance" text="Heure" prefWidth="100"/>
+                            <TableColumn fx:id="colContenuSeance" text="Contenu" prefWidth="200"/>
+                            <TableColumn fx:id="colValideSeance" text="Validée" prefWidth="75"/>
+                        </columns>
+                    </TableView>
+                </VBox>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

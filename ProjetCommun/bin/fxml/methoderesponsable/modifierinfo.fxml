@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="Controleur.methoderesponsable.ModifierInfoControleur"
+      style="-fx-padding: 20;">
+    <Label text="Modifier mes informations" style="-fx-font-size: 16px; -fx-font-weight: bold;" />
+    <TextField fx:id="prenomField" promptText="Prénom" maxWidth="300" style="-fx-font-size:15px;"/>
+    <TextField fx:id="nomField" promptText="Nom" maxWidth="300" style="-fx-font-size:15px;"/>
+    <TextField fx:id="emailField" promptText="Email" maxWidth="300" style="-fx-font-size:15px;"/>
+    <Button text="Mettre à jour" onAction="#modifierInfos" style="-fx-background-color: #3f51b5; -fx-text-fill: white; -fx-background-radius: 6px;  -fx-font-weight: bold; -fx-cursor: hand; -fx-pref-width: 150; -fx-padding: 8 0;" />
+    <Label fx:id="messageLabel" wrapText="true" style="-fx-text-fill: red;" />
+</VBox>
