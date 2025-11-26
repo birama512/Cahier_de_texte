@@ -1,4 +1,4 @@
-!SESSION 2025-05-04 14:38:13.632 -----------------------------------------------
+!SESSION 2025-11-21 08:41:01.596 -----------------------------------------------
 eclipse.buildId=4.34.0.20241128-0756
 java.version=21.0.5
 java.vendor=Eclipse Adoptium
@@ -7,10 +7,10 @@ Framework arguments:  -product org.eclipse.epp.package.java.product
 Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.java.product
 
 This is a continuation of log file C:\Users\Administrator\OneDrive\Desktop\PROJET JAVA\.metadata\.bak_4.log
-Created Time: 2025-05-04 15:49:52.757
+Created Time: 2025-11-21 09:23:07.397
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.757
-!MESSAGE Unexpected symbol '|' in path "jdk.jfr|jdk/jfr/internal/util/ValueFormatter.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.397
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$15.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -71,8 +71,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.758
-!MESSAGE Unexpected symbol '|' in path "jdk.javadoc|jdk/javadoc/internal/doclets/formats/html/Table$Tab.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.398
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$16.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -133,8 +133,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.759
-!MESSAGE Unexpected symbol '|' in path "java.base|java/lang/Byte.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.398
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$17.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -195,8 +195,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.760
-!MESSAGE Unexpected symbol '|' in path "java.desktop|com/sun/media/sound/ModelConnectionBlock.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.399
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$18.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -257,8 +257,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.761
-!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/cldr/ext/CurrencyNames_pl.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.399
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$19.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -319,8 +319,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.762
-!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/cldr/ext/LocaleNames_ar_EG.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.400
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$2.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -381,8 +381,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.763
-!MESSAGE Unexpected symbol '|' in path "java.desktop|com/sun/media/sound/ModelSource.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.400
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$20.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -443,8 +443,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.764
-!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/cldr/ext/CurrencyNames_kk.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.401
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$21.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -505,8 +505,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.765
-!MESSAGE Unexpected symbol '|' in path "jdk.crypto.ec|sun/security/ec/ECDSASignature$SHA3_384inP1363Format.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.401
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$22.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -567,8 +567,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.766
-!MESSAGE Unexpected symbol '|' in path "java.desktop|com/sun/imageio/stream/StreamCloser$CloseAction.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.402
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$23.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -629,8 +629,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.767
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/JEditorPane$JEditorPaneAccessibleHypertextSupport.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.402
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$24.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -691,8 +691,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.768
-!MESSAGE Unexpected symbol '|' in path "java.net.http|jdk/internal/net/http/RequestPublishers$IterablePublisher.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.403
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$25.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -753,8 +753,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.769
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/security/ssl/CertificateRequest$T10CertificateRequestMessage.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.403
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$26.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -815,8 +815,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.770
-!MESSAGE Unexpected symbol '|' in path "jdk.internal.opt|jdk/internal/joptsimple/internal/Messages.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.404
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$27.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -877,8 +877,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.771
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/awt/AWTCharset$Encoder.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.404
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$3.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -939,8 +939,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.772
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/java2d/loops/MaskBlit$TraceMaskBlit.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.405
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$4.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1001,8 +1001,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.773
-!MESSAGE Unexpected symbol '|' in path "java.base|jdk/internal/util/random/RandomSupport$AbstractSplittableGenerator$RandomIntsSpliterator.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.405
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$5.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1063,8 +1063,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.774
-!MESSAGE Unexpected symbol '|' in path "jdk.jlink|jdk/tools/jmod/resources/jmod.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.406
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$6.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1125,8 +1125,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.775
-!MESSAGE Unexpected symbol '|' in path "java.compiler|javax/lang/model/util/AbstractAnnotationValueVisitor6.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.406
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$7.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1187,8 +1187,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.776
-!MESSAGE Unexpected symbol '|' in path "java.base|jdk/internal/foreign/abi/ppc64/PPC64Architecture.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.407
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$8.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1249,8 +1249,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.776
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/nio/fs/AbstractPoller$Request.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.407
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/DocCommentParser$9.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1311,8 +1311,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.777
-!MESSAGE Unexpected symbol '|' in path "java.base|java/util/zip/ZipFile$Source$Key.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.408
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/parser/JavacParser$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1373,8 +1373,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.778
-!MESSAGE Unexpected symbol '|' in path "jdk.jshell|jdk/internal/jshell/tool/JShellTool$FixedCompletionProvider.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.408
+!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/text/resources/cldr/ext/FormatData_nl_BE.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1435,8 +1435,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.779
-!MESSAGE Unexpected symbol '|' in path "java.base|java/math/BigDecimal.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.409
+!MESSAGE Unexpected symbol '|' in path "jdk.internal.vm.ci|jdk/vm/ci/code/site/DataPatch.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1497,8 +1497,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.780
-!MESSAGE Unexpected symbol '|' in path "jdk.hotspot.agent|sun/jvm/hotspot/debugger/NoSuchSymbolException.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.409
+!MESSAGE Unexpected symbol '|' in path "java.base|java/lang/invoke/VolatileCallSite.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1559,8 +1559,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.781
-!MESSAGE Unexpected symbol '|' in path "jdk.security.auth|com/sun/security/auth/NTUserPrincipal.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.410
+!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/java2d/d3d/D3DPaints.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1621,8 +1621,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.782
-!MESSAGE Unexpected symbol '|' in path "java.xml.crypto|com/sun/org/apache/xml/internal/security/algorithms/SignatureAlgorithmSpi.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.410
+!MESSAGE Unexpected symbol '|' in path "java.base|java/time/chrono/Ser.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1683,8 +1683,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.783
-!MESSAGE Unexpected symbol '|' in path "java.base|java/util/ResourceBundle$NoFallbackControl.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.411
+!MESSAGE Unexpected symbol '|' in path "java.desktop|com/sun/media/sound/SoftChannelProxy.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1745,8 +1745,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.784
-!MESSAGE Unexpected symbol '|' in path "java.compiler|javax/lang/model/util/AbstractElementVisitor14.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.411
+!MESSAGE Unexpected symbol '|' in path "jdk.hotspot.agent|sun/jvm/hotspot/utilities/ObjectReader$FieldSetter.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1807,8 +1807,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.785
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/FocusManager.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.412
+!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/ext/CurrencyNames_pt.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1869,8 +1869,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.786
-!MESSAGE Unexpected symbol '|' in path "jdk.jfr|jdk/jfr/internal/PrivateAccess.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.412
+!MESSAGE Unexpected symbol '|' in path "jdk.hotspot.agent|sun/jvm/hotspot/debugger/cdbg/basic/BasicNamedFieldIdentifier.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1931,8 +1931,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.787
-!MESSAGE Unexpected symbol '|' in path "java.desktop|java/awt/Robot.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.413
+!MESSAGE Unexpected symbol '|' in path "java.base|java/util/stream/Nodes$InternalNodeSpliterator$OfRef.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -1993,8 +1993,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.788
-!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xerces/internal/jaxp/validation/DOMResultAugmentor.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.413
+!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/cldr/ext/CurrencyNames_en_MO.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2055,8 +2055,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.789
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/nio/ch/DatagramChannelImpl$DefaultOptionsHolder.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.414
+!MESSAGE Unexpected symbol '|' in path "jdk.jshell|jdk/internal/jshell/tool/IOContext.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2117,8 +2117,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.790
-!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/cldr/ext/CurrencyNames_en_DK.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.414
+!MESSAGE Unexpected symbol '|' in path "jdk.hotspot.agent|sun/jvm/hotspot/ui/table/SortHeaderMouseAdapter.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2179,8 +2179,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.791
-!MESSAGE Unexpected symbol '|' in path "jdk.jfr|jdk/jfr/internal/jfc/model/XmlFlag.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.415
+!MESSAGE Unexpected symbol '|' in path "java.security.jgss|sun/security/krb5/KrbAsReqBuilder.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2241,8 +2241,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.791
-!MESSAGE Unexpected symbol '|' in path "java.base|jdk/internal/foreign/abi/ppc64/CallArranger$BindingCalculator.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.415
+!MESSAGE Unexpected symbol '|' in path "java.xml|jdk/xml/internal/XMLLimitAnalyzer.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2303,8 +2303,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.792
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/awt/www/content/image/x_xpixmap.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.415
+!MESSAGE Unexpected symbol '|' in path "jdk.crypto.cryptoki|sun/security/pkcs11/P11Key$P11TlsMasterSecretKey.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2365,8 +2365,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.793
-!MESSAGE Unexpected symbol '|' in path "jdk.crypto.cryptoki|sun/security/pkcs11/TemplateManager$Template.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.416
+!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/bcel/internal/util/InstructionFinder.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2427,8 +2427,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.794
-!MESSAGE Unexpected symbol '|' in path "java.base|java/util/zip/ZipConstants64.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.416
+!MESSAGE Unexpected symbol '|' in path "jdk.jshell|jdk/jshell/MemoryFileManager.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2489,8 +2489,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.795
-!MESSAGE Unexpected symbol '|' in path "java.xml.crypto|org/jcp/xml/dsig/internal/dom/DOMHMACSignatureMethod$SHA224.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.417
+!MESSAGE Unexpected symbol '|' in path "java.base|sun/security/x509/AlgIdDSA.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2551,8 +2551,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.796
-!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xml/internal/serializer/dom3/DOMErrorHandlerImpl.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.417
+!MESSAGE Unexpected symbol '|' in path "jdk.jdeps|com/sun/tools/classfile/ConstantPool$CONSTANT_Fieldref_info.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2613,8 +2613,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.797
-!MESSAGE Unexpected symbol '|' in path "java.net.http|jdk/internal/net/http/frame/MalformedFrame.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.418
+!MESSAGE Unexpected symbol '|' in path "java.security.jgss|sun/security/krb5/internal/crypto/dk/AesDkCrypto.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2675,8 +2675,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.798
-!MESSAGE Unexpected symbol '|' in path "java.desktop|com/sun/java/swing/plaf/motif/MotifLookAndFeel.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.419
+!MESSAGE Unexpected symbol '|' in path "java.base|jdk/internal/foreign/abi/BindingInterpreter.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2737,8 +2737,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.799
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/awt/www/content/image/x_xbitmap.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.419
+!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/JMenu$MenuChangeListener.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2799,8 +2799,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.800
-!MESSAGE Unexpected symbol '|' in path "java.base|java/util/ResourceBundle$ResourceBundleProviderHelper.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.420
+!MESSAGE Unexpected symbol '|' in path "java.smartcardio|sun/security/smartcardio/CardImpl.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2861,8 +2861,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.801
-!MESSAGE Unexpected symbol '|' in path "java.xml|org/xml/sax/helpers/XMLReaderFactory.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.421
+!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xalan/internal/xsltc/compiler/KeyPattern.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2923,8 +2923,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.802
-!MESSAGE Unexpected symbol '|' in path "java.net.http|jdk/internal/net/http/LineSubscriberAdapter.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.421
+!MESSAGE Unexpected symbol '|' in path "jdk.jdeps|com/sun/tools/classfile/Dependencies$TargetRegexFilter.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -2985,8 +2985,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.803
-!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/util/ByteBuffer.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.422
+!MESSAGE Unexpected symbol '|' in path "jdk.jshell|jdk/jshell/PersistentSnippet.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3047,8 +3047,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.804
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/plaf/basic/BasicOptionPaneUI$ButtonFactory$ConstrainedButton.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.423
+!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/plaf/nimbus/PopupMenuSeparatorPainter.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3109,8 +3109,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.805
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/Box$AccessibleBox.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.423
+!MESSAGE Unexpected symbol '|' in path "jdk.charsets|sun/nio/cs/ext/IBM949$DecodeHolder.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3171,8 +3171,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.806
-!MESSAGE Unexpected symbol '|' in path "java.base|java/io/FileWriter.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.424
+!MESSAGE Unexpected symbol '|' in path "java.base|java/util/concurrent/ScheduledThreadPoolExecutor.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3233,8 +3233,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.807
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/font/FontDesignMetrics.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.424
+!MESSAGE Unexpected symbol '|' in path "java.base|java/util/Scanner$FindSpliterator.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3295,8 +3295,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.808
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/plaf/basic/BasicBorders$ButtonBorder.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.425
+!MESSAGE Unexpected symbol '|' in path "jdk.crypto.cryptoki|sun/security/pkcs11/P11Key$P11RSAPublicKey.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3357,8 +3357,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.809
-!MESSAGE Unexpected symbol '|' in path "java.base|javax/net/ssl/StandardConstants.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.426
+!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/cldr/ext/LocaleNames_oc.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3419,8 +3419,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.810
-!MESSAGE Unexpected symbol '|' in path "java.management|com/sun/jmx/mbeanserver/MBeanAnalyzer$AttrMethods.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.426
+!MESSAGE Unexpected symbol '|' in path "java.base|java/lang/invoke/MethodHandleImpl$AsVarargsCollector.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3481,8 +3481,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.811
-!MESSAGE Unexpected symbol '|' in path "java.base|java/util/UnknownFormatConversionException.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.427
+!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/cldr/ext/TimeZoneNames_zh_Hans_SG.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3543,8 +3543,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.812
-!MESSAGE Unexpected symbol '|' in path "jdk.jfr|jdk/jfr/internal/dcmd/ArgumentParser.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.428
+!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/ext/LocaleNames_sl.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3605,8 +3605,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.813
-!MESSAGE Unexpected symbol '|' in path "java.desktop|java/awt/dnd/DropTargetDropEvent.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.428
+!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/font/FontDesignMetrics$KeyReference.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3667,8 +3667,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.814
-!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xerces/internal/impl/xpath/XPath$1.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.429
+!MESSAGE Unexpected symbol '|' in path "jdk.jstatd|sun/jvmstat/perfdata/monitor/protocol/rmi/RemoteVmManager.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3729,8 +3729,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.814
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/imageio/plugins/tiff/ExifTIFFTagSet$SubSecTime.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.429
+!MESSAGE Unexpected symbol '|' in path "java.base|com/sun/crypto/provider/PBES1Core.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3791,8 +3791,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.816
-!MESSAGE Unexpected symbol '|' in path "java.xml|org/xml/sax/ext/DefaultHandler2.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.430
+!MESSAGE Unexpected symbol '|' in path "java.base|sun/security/ssl/SSLLogger$SSLConsoleLogger.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3853,8 +3853,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.817
-!MESSAGE Unexpected symbol '|' in path "java.xml|javax/xml/xpath/XPathFactoryFinder$1.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.430
+!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/text/MaskFormatter$LowerCaseCharacter.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3915,8 +3915,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.818
-!MESSAGE Unexpected symbol '|' in path "java.xml|javax/xml/xpath/XPathFactoryFinder$2.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.431
+!MESSAGE Unexpected symbol '|' in path "jdk.jconsole|sun/tools/jconsole/Plotter.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -3977,8 +3977,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.819
-!MESSAGE Unexpected symbol '|' in path "java.base|javax/net/SocketFactory.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.431
+!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/awt/datatransfer/SunClipboard.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4039,8 +4039,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.820
-!MESSAGE Unexpected symbol '|' in path "java.desktop|com/sun/media/sound/DirectAudioDevice.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.432
+!MESSAGE Unexpected symbol '|' in path "jdk.crypto.ec|sun/security/ec/ECDSASignature$SHA224inP1363Format.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4101,8 +4101,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.821
-!MESSAGE Unexpected symbol '|' in path "jdk.jlink|jdk/tools/jlink/internal/plugins/ExcludePlugin.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.432
+!MESSAGE Unexpected symbol '|' in path "jdk.sctp|com/sun/nio/sctp/ShutdownNotification.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4163,8 +4163,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.822
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/reflect/misc/ReflectUtil.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.433
+!MESSAGE Unexpected symbol '|' in path "java.base|jdk/internal/loader/NativeLibraries$LibraryPaths.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4225,8 +4225,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.823
-!MESSAGE Unexpected symbol '|' in path "java.scripting|javax/script/SimpleBindings.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.433
+!MESSAGE Unexpected symbol '|' in path "java.logging|java/util/logging/LogManager$RootLogger.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4287,8 +4287,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.824
-!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xml/internal/dtm/ref/DTMDefaultBaseIterators$PrecedingIterator.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.434
+!MESSAGE Unexpected symbol '|' in path "java.desktop|com/sun/java/swing/plaf/windows/WindowsIconFactory$FrameButtonIcon.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4349,8 +4349,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.825
-!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/text/resources/cldr/ext/FormatData_naq.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.434
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/processing/JavacRoundEnvironment$AnnotationSetScanner.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4411,8 +4411,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.826
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/awt/image/ImageDecoder$1.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.435
+!MESSAGE Unexpected symbol '|' in path "java.compiler|javax/lang/model/util/SimpleElementVisitor7.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4473,8 +4473,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.827
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/awt/image/ImageFetcher$1.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.436
+!MESSAGE Unexpected symbol '|' in path "java.base|java/util/MissingFormatArgumentException.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4535,8 +4535,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.828
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/awt/image/ImagingLib$1.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.436
+!MESSAGE Unexpected symbol '|' in path "jdk.internal.jvmstat|sun/jvmstat/perfdata/monitor/protocol/local/MonitoredHostProvider.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4597,8 +4597,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.829
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/awt/image/JPEGImageDecoder$1.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.437
+!MESSAGE Unexpected symbol '|' in path "jdk.jconsole|sun/tools/jconsole/BorderedComponent.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4659,8 +4659,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.830
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/awt/image/MultiResolutionCachedImage$1.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.437
+!MESSAGE Unexpected symbol '|' in path "jdk.jpackage|jdk/jpackage/internal/DottedVersion.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4721,8 +4721,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.831
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/awt/image/NativeLibLoader$1.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.438
+!MESSAGE Unexpected symbol '|' in path "jdk.internal.vm.ci|jdk/vm/ci/hotspot/HotSpotMetaAccessProvider.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4783,8 +4783,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.832
-!MESSAGE Unexpected symbol '|' in path "java.base|java/lang/constant/AsTypeMethodHandleDesc.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.439
+!MESSAGE Unexpected symbol '|' in path "java.rmi|java/rmi/RMISecurityManager.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4845,8 +4845,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.833
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/util/resources/BreakIteratorResourceBundle.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.439
+!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xml/internal/utils/res/XResourceBundle.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4907,8 +4907,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.834
-!MESSAGE Unexpected symbol '|' in path "java.base|java/util/stream/DoublePipeline$StatelessOp.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.440
+!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/cldr/ext/CurrencyNames_en_SE.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -4969,8 +4969,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.835
-!MESSAGE Unexpected symbol '|' in path "java.base|jdk/internal/perf/Perf$CleanerAction.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.441
+!MESSAGE Unexpected symbol '|' in path "java.rmi|sun/rmi/transport/DGCImpl_Stub.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5031,8 +5031,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.836
-!MESSAGE Unexpected symbol '|' in path "jdk.jshell|jdk/jshell/SourceCodeAnalysis$QualifiedNames.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.441
+!MESSAGE Unexpected symbol '|' in path "jdk.dynalink|jdk/dynalink/beans/AbstractJavaLinker.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5093,8 +5093,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.837
-!MESSAGE Unexpected symbol '|' in path "jdk.jlink|jdk/tools/jlink/internal/ImageResourcesTree$Node.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.442
+!MESSAGE Unexpected symbol '|' in path "java.sql.rowset|javax/sql/rowset/spi/SyncFactory$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5155,8 +5155,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.837
-!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xerces/internal/impl/dv/xs/DoubleDV$XDouble.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.443
+!MESSAGE Unexpected symbol '|' in path "java.sql.rowset|javax/sql/rowset/spi/SyncFactory$2.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5217,8 +5217,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.838
-!MESSAGE Unexpected symbol '|' in path "java.base|java/util/Locale.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.443
+!MESSAGE Unexpected symbol '|' in path "java.base|java/lang/Module$1DummyModuleInfo.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5279,8 +5279,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.839
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/plaf/nimbus/ProgressBarIndeterminateState.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.444
+!MESSAGE Unexpected symbol '|' in path "java.desktop|java/awt/Cursor$CursorDisposer.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5341,8 +5341,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.840
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/print/PrintJob2D.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.445
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/CookiePolicy$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5403,8 +5403,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.841
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/net/www/protocol/http/AuthCacheValue.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.445
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/CookiePolicy$2.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5465,8 +5465,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.842
-!MESSAGE Unexpected symbol '|' in path "jdk.internal.jvmstat|sun/jvmstat/perfdata/monitor/v2_0/PerfDataBuffer.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.446
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/CookiePolicy$3.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5527,8 +5527,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.843
-!MESSAGE Unexpected symbol '|' in path "jdk.hotspot.agent|sun/jvm/hotspot/ui/JavaThreadsPanel$JavaThreadsColumnModel.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.447
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/DatagramSocket$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5589,8 +5589,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.844
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/security/jca/ServiceId.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.447
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/HttpConnectSocketImpl$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5651,8 +5651,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.845
-!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/cldr/ext/CurrencyNames_zh_Hant_MO.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.448
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/HttpConnectSocketImpl$2.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5713,8 +5713,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.846
-!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/text/resources/ext/FormatData_fr_CA.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.449
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/HttpCookie$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5775,8 +5775,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.847
-!MESSAGE Unexpected symbol '|' in path "java.naming|javax/naming/BinaryRefAddr.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.449
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/HttpCookie$10.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5837,8 +5837,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.847
-!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xml/internal/utils/WrongParserException.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.450
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/HttpCookie$11.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5899,8 +5899,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.848
-!MESSAGE Unexpected symbol '|' in path "jdk.internal.vm.ci|jdk/vm/ci/hotspot/riscv64/RISCV64HotSpotJVMCIBackendFactory.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.450
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/HttpCookie$12.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -5961,8 +5961,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.849
-!MESSAGE Unexpected symbol '|' in path "java.net.http|jdk/internal/net/http/frame/ContinuationFrame.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.450
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/HttpCookie$2.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6023,8 +6023,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.850
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/print/attribute/standard/DialogTypeSelection.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.451
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/HttpCookie$3.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6085,8 +6085,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.851
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/net/dns/ResolverConfigurationImpl$AddressChangeListener.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.451
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/HttpCookie$4.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6147,8 +6147,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.852
-!MESSAGE Unexpected symbol '|' in path "jdk.hotspot.agent|sun/jvm/hotspot/code/SingletonBlob.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.452
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/HttpCookie$5.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6209,8 +6209,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.853
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/plaf/metal/MetalBorders$WarningDialogBorder.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.452
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/HttpCookie$6.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6271,8 +6271,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.854
-!MESSAGE Unexpected symbol '|' in path "jdk.jdeps|com/sun/tools/jdeps/resources/jdeps_de.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.453
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/HttpCookie$7.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6333,8 +6333,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.855
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/security/ssl/ECDHKeyExchange$ECDHEXDHKAGenerator.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.453
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/HttpCookie$8.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6395,8 +6395,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.855
-!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/tree/DCTree$DCUnknownInlineTag.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.454
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/HttpCookie$9.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6457,8 +6457,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.856
-!MESSAGE Unexpected symbol '|' in path "jdk.crypto.cryptoki|sun/security/pkcs11/KeyCache.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.454
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/IDN$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6519,8 +6519,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.857
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/nio/ch/SelectorImpl.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.455
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/InetAddress$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6581,8 +6581,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.858
-!MESSAGE Unexpected symbol '|' in path "java.base|java/util/ArrayPrefixHelpers$LongCumulateTask.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.455
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/NetworkInterface$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6643,8 +6643,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.859
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/awt/windows/WPrintDialog.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.455
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/SocketPermission$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6705,8 +6705,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.860
-!MESSAGE Unexpected symbol '|' in path "java.desktop|com/sun/imageio/plugins/jpeg/JFIFMarkerSegment$JFIFThumbPalette.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.456
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/SocksSocketImpl$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6767,8 +6767,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.861
-!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/cldr/ext/CurrencyNames_ff_Adlm_CM.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.456
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/SocksSocketImpl$2.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6829,8 +6829,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.862
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/security/ssl/ExtendedMasterSecretExtension.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.457
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/SocksSocketImpl$3.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6891,8 +6891,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.862
-!MESSAGE Unexpected symbol '|' in path "jdk.jdeps|com/sun/tools/classfile/StackMapTable_attribute$InvalidStackMap.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.457
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/URI$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -6953,8 +6953,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.863
-!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/comp/DeferredAttr$DeferredAttrDiagHandler.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.458
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/URL$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7015,8 +7015,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.864
-!MESSAGE Unexpected symbol '|' in path "jdk.jdi|com/sun/tools/jdi/JDWP$StackFrame.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.458
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/URL$2.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7077,8 +7077,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.865
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/imageio/plugins/tiff/BaselineTIFFTagSet$ResolutionUnit.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.459
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/URL$3.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7139,8 +7139,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.865
-!MESSAGE Unexpected symbol '|' in path "java.naming|javax/naming/directory/InitialDirContext.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.459
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/URLClassLoader$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7201,8 +7201,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.866
-!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/text/resources/ext/FormatData_ko.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.460
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/URLClassLoader$2.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7263,8 +7263,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.867
-!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/util/Context$Key.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.460
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/URLClassLoader$3$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7325,8 +7325,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.867
-!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/text/resources/ext/FormatData_es_CR.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.460
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/URLClassLoader$3.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7387,8 +7387,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.868
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/filechooser/FileSystemView.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.461
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/URLClassLoader$4.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7449,8 +7449,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.869
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/plaf/basic/BasicSplitPaneDivider$OneTouchActionHandler.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.462
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/URLClassLoader$5.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7511,8 +7511,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.869
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/plaf/basic/BasicScrollBarUI$ArrowButtonListener.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.462
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/URLClassLoader$6.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7573,8 +7573,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.870
-!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xalan/internal/xsltc/compiler/NamespaceAlias.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.462
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/URLConnection$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7635,8 +7635,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.870
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/security/ssl/KAKeyDerivation.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.463
+!MESSAGE Unexpected symbol '|' in path "java.base|java/net/URLConnection$2.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7697,8 +7697,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.871
-!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xerces/internal/xpointer/ElementSchemePointer$Scanner.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.463
+!MESSAGE Unexpected symbol '|' in path "java.xml.crypto|javax/xml/crypto/KeySelectorException.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7759,8 +7759,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.872
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/text/html/parser/Element.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.464
+!MESSAGE Unexpected symbol '|' in path "java.naming|javax/naming/NameImpl.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7821,8 +7821,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.872
-!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/cldr/ext/CurrencyNames_en_ZM.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.464
+!MESSAGE Unexpected symbol '|' in path "java.base|java/lang/foreign/snippets/Snippets$SegmentAllocatorSnippets.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7883,8 +7883,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.873
-!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/bcel/internal/generic/MethodGen$BranchStack.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.465
+!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xalan/internal/xsltc/dom/AnyNodeCounter.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -7945,8 +7945,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.874
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/JList$AccessibleJList$AccessibleJListChild.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.465
+!MESSAGE Unexpected symbol '|' in path "java.management|javax/management/ImmutableDescriptor.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8007,8 +8007,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.874
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/security/ssl/OutputRecord$T13PaddingHolder.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.466
+!MESSAGE Unexpected symbol '|' in path "java.base|java/util/ImmutableCollections$ListN.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8069,8 +8069,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.875
-!MESSAGE Unexpected symbol '|' in path "jdk.jdeps|com/sun/tools/jdeprscan/scan/ClassFinder.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.466
+!MESSAGE Unexpected symbol '|' in path "java.base|sun/util/locale/provider/CalendarNameProviderImpl.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8131,8 +8131,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.876
-!MESSAGE Unexpected symbol '|' in path "java.desktop|com/sun/accessibility/internal/resources/accessibility.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.467
+!MESSAGE Unexpected symbol '|' in path "jdk.net|jdk/net/ExtendedSocketOptions$2.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8193,8 +8193,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.876
-!MESSAGE Unexpected symbol '|' in path "jdk.jshell|jdk/internal/jshell/tool/resources/l10n_de.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.467
+!MESSAGE Unexpected symbol '|' in path "java.base|jdk/internal/classfile/impl/AbstractInstruction$UnboundRetInstruction.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8255,8 +8255,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.878
-!MESSAGE Unexpected symbol '|' in path "java.security.jgss|sun/security/krb5/KrbException.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.468
+!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/ext/CurrencyNames_es_MX.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8317,8 +8317,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.879
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/sound/sampled/spi/MixerProvider.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.468
+!MESSAGE Unexpected symbol '|' in path "jdk.hotspot.agent|sun/jvm/hotspot/ui/MemoryViewer.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8379,8 +8379,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.880
-!MESSAGE Unexpected symbol '|' in path "java.base|java/lang/FdLibm.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.468
+!MESSAGE Unexpected symbol '|' in path "java.naming|javax/naming/spi/DirStateFactory$Result.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8441,8 +8441,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.881
-!MESSAGE Unexpected symbol '|' in path "java.compiler|javax/lang/model/util/SimpleAnnotationValueVisitor14.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.469
+!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/text/resources/ext/JavaTimeSupplementary_he.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8503,8 +8503,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.881
-!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/cldr/ext/CurrencyNames_en_PK.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.469
+!MESSAGE Unexpected symbol '|' in path "java.base|sun/security/ssl/ServerHello$T13HelloRetryRequestConsumer.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8565,8 +8565,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.882
-!MESSAGE Unexpected symbol '|' in path "jdk.jdeps|com/sun/tools/jdeps/Module$UnnamedModule.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.470
+!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/awt/SunGraphicsCallback.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8627,8 +8627,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.883
-!MESSAGE Unexpected symbol '|' in path "java.xml.crypto|com/sun/org/apache/xml/internal/security/c14n/CanonicalizationException.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.470
+!MESSAGE Unexpected symbol '|' in path "java.security.jgss|sun/security/krb5/internal/ASReq.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8689,8 +8689,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.883
-!MESSAGE Unexpected symbol '|' in path "jdk.crypto.cryptoki|sun/security/pkcs11/P11KeyStore$AliasInfo.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.471
+!MESSAGE Unexpected symbol '|' in path "java.base|sun/util/resources/Bundles$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8751,8 +8751,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.884
-!MESSAGE Unexpected symbol '|' in path "java.base|java/security/AlgorithmParameters.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.471
+!MESSAGE Unexpected symbol '|' in path "java.base|sun/util/resources/Bundles$2.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8813,8 +8813,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.885
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/awt/FontConfiguration.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.472
+!MESSAGE Unexpected symbol '|' in path "java.base|sun/util/resources/LocaleData$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8875,8 +8875,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.885
-!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xerces/internal/jaxp/validation/AbstractXMLSchema.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.472
+!MESSAGE Unexpected symbol '|' in path "java.base|sun/util/resources/LocaleData$2.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8937,8 +8937,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.886
-!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xerces/internal/impl/xs/opti/SchemaDOM.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.473
+!MESSAGE Unexpected symbol '|' in path "java.base|sun/util/resources/ParallelListResourceBundle$KeySet$1.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -8999,8 +8999,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.887
-!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xml/internal/res/XMLErrorResources_zh_CN.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.473
+!MESSAGE Unexpected symbol '|' in path "java.rmi|java/rmi/ServerError.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9061,8 +9061,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.888
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/java2d/loops/ScaledBlit.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.473
+!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/event/MenuKeyEvent.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9123,8 +9123,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.889
-!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/cldr/ext/TimeZoneNames_gsw.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.474
+!MESSAGE Unexpected symbol '|' in path "java.base|java/nio/ByteBufferAsLongBufferRB.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9185,8 +9185,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.889
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/nio/cs/ThreadLocalCoders.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.474
+!MESSAGE Unexpected symbol '|' in path "jdk.internal.vm.ci|jdk/vm/ci/hotspot/amd64/AMD64HotSpotJVMCIBackendFactory.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9247,8 +9247,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.890
-!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/swing/text/CompoundPrintable.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.475
+!MESSAGE Unexpected symbol '|' in path "java.base|sun/util/locale/provider/JRELocaleConstants.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9309,8 +9309,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.891
-!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/cldr/ext/TimeZoneNames_fr_GF.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.475
+!MESSAGE Unexpected symbol '|' in path "java.base|jdk/internal/classfile/impl/BoundAttribute$BoundLineNumberTableAttribute.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9371,8 +9371,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.891
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/util/BuddhistCalendar.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.476
+!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/util/resources/cldr/ext/LocaleNames_jv.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9433,8 +9433,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.892
-!MESSAGE Unexpected symbol '|' in path "java.rmi|sun/rmi/transport/LiveRef.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.476
+!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/ActionPropertyChangeListener.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9495,8 +9495,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.894
-!MESSAGE Unexpected symbol '|' in path "java.base|com/sun/crypto/provider/PBEKeyFactory$PBEWithSHA1AndRC4_40.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.477
+!MESSAGE Unexpected symbol '|' in path "jdk.management.jfr|jdk/management/jfr/FlightRecorderMXBeanImpl$MXBeanListener.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9557,8 +9557,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.895
-!MESSAGE Unexpected symbol '|' in path "jdk.javadoc|jdk/javadoc/internal/doclets/formats/html/AllClassesIndexWriter.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.477
+!MESSAGE Unexpected symbol '|' in path "jdk.hotspot.agent|sun/jvm/hotspot/gc/shenandoah/ShenandoahHeapRegion.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9619,8 +9619,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.896
-!MESSAGE Unexpected symbol '|' in path "java.compiler|javax/lang/model/util/ElementKindVisitor6.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.478
+!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xalan/internal/xsltc/compiler/SymbolTable.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9681,8 +9681,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.897
-!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xpath/internal/functions/FuncFalse.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.478
+!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/JTree$TreeModelHandler.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9743,8 +9743,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.898
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/plaf/nimbus/InternalFrameWindowFocusedState.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.479
+!MESSAGE Unexpected symbol '|' in path "java.base|sun/security/ssl/HandshakeHash$T10HandshakeHash.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9805,8 +9805,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.899
-!MESSAGE Unexpected symbol '|' in path "java.base|java/text/ParseException.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.479
+!MESSAGE Unexpected symbol '|' in path "java.desktop|com/sun/java/swing/plaf/windows/WindowsTreeUI$CollapsedIcon.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9867,8 +9867,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.900
-!MESSAGE Unexpected symbol '|' in path "java.base|sun/security/ssl/NewSessionTicket$T13NewSessionTicketProducer.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.480
+!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/tree/DCTree$DCEndElement.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9929,8 +9929,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.901
-!MESSAGE Unexpected symbol '|' in path "jdk.jfr|jdk/jfr/internal/jfc/model/XmlElement.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.480
+!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xalan/internal/xsltc/dom/SAXImpl$NamespaceChildrenIterator.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -9991,8 +9991,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.902
-!MESSAGE Unexpected symbol '|' in path "jdk.javadoc|jdk/javadoc/internal/doclets/toolkit/util/MetaKeywords.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.480
+!MESSAGE Unexpected symbol '|' in path "jdk.jdeps|com/sun/tools/classfile/MethodParameters_attribute$Entry.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -10053,8 +10053,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.903
-!MESSAGE Unexpected symbol '|' in path "jdk.hotspot.agent|sun/jvm/hotspot/interpreter/BytecodeBipush.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.481
+!MESSAGE Unexpected symbol '|' in path "java.base|sun/text/resources/CollationData.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -10115,8 +10115,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.904
-!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xml/internal/serializer/dom3/DOMErrorImpl.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.481
+!MESSAGE Unexpected symbol '|' in path "java.base|jdk/internal/jrtfs/JrtFileSystemProvider.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -10177,8 +10177,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.905
-!MESSAGE Unexpected symbol '|' in path "jdk.jlink|jdk/tools/jlink/internal/AbstractResourcePoolEntry.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.482
+!MESSAGE Unexpected symbol '|' in path "jdk.hotspot.agent|sun/jvm/hotspot/opto/MachCallRuntimeNode.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -10239,8 +10239,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.906
-!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xerces/internal/impl/xs/traversers/XSDAbstractParticleTraverser$ParticleArray.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.482
+!MESSAGE Unexpected symbol '|' in path "java.base|java/util/concurrent/atomic/AtomicLongFieldUpdater$LockedUpdater.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -10301,8 +10301,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.907
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/text/html/TableView$ColumnIterator.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.483
+!MESSAGE Unexpected symbol '|' in path "jdk.hotspot.agent|sun/jvm/hotspot/gc/x/XGranuleMapForPageTable$Iterator.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -10363,8 +10363,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.908
-!MESSAGE Unexpected symbol '|' in path "jdk.compiler|com/sun/tools/javac/jvm/StringConcat$IndyPlain.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.483
+!MESSAGE Unexpected symbol '|' in path "java.xml|com/sun/org/apache/xalan/internal/xsltc/dom/KeyIndex$KeyIndexIterator$KeyIndexHeapNode.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -10425,8 +10425,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.909
-!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/swing/plaf/synth/SynthTableHeaderUI$HeaderRenderer.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.484
+!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/print/attribute/HashDocAttributeSet.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -10487,8 +10487,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.909
-!MESSAGE Unexpected symbol '|' in path "jdk.hotspot.agent|sun/jvm/hotspot/debugger/cdbg/ClosestSymbol.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.484
+!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/java2d/pipe/TextRenderer.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -10549,8 +10549,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.910
-!MESSAGE Unexpected symbol '|' in path "java.base|java/lang/Void.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.485
+!MESSAGE Unexpected symbol '|' in path "jdk.hotspot.agent|sun/jvm/hotspot/ui/tree/RootTreeNodeAdapter.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -10611,8 +10611,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.911
-!MESSAGE Unexpected symbol '|' in path "jdk.localedata|sun/text/resources/ext/JavaTimeSupplementary_hr.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.485
+!MESSAGE Unexpected symbol '|' in path "java.desktop|sun/awt/windows/WMenuPeer.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
@@ -10673,8 +10673,8 @@ java.lang.IllegalArgumentException
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.jdt.core 2 4 2025-05-04 15:49:52.912
-!MESSAGE Unexpected symbol '|' in path "jdk.jdeps|com/sun/tools/classfile/RuntimeInvisibleTypeAnnotations_attribute.class".
+!ENTRY org.eclipse.jdt.core 2 4 2025-11-21 09:23:07.486
+!MESSAGE Unexpected symbol '|' in path "java.desktop|javax/imageio/plugins/tiff/BaselineTIFFTagSet$YCbCrPositioning.class".
 !STACK 0
 java.lang.IllegalArgumentException
 	at org.eclipse.jdt.internal.core.search.JavaSearchScope.encloses(JavaSearchScope.java:438)
