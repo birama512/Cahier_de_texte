@@ -378,5 +378,27 @@ public class DatabaseManager {
            }
 
         return null;
-      }      
+      } 
+    
+    
+    public static boolean creerCompte(String prenom, String nom, String email, String motDePasse, String role) {
+        String sql = "INSERT INTO utilisateur (prenom, nom, email, motDePasse, role) VALUES (?, ?, ?, ?, ?)";
+
+        try (Connection conn = getConnection();
+             PreparedStatement stmt = conn.prepareStatement(sql)) {
+
+            stmt.setString(1, prenom);
+            stmt.setString(2, nom);
+            stmt.setString(3, email);
+            stmt.setString(4, motDePasse);
+            stmt.setString(5, role);
+
+            return stmt.executeUpdate() > 0;
+
+        } catch (SQLException e) {
+            System.out.println("Erreur lors de la création du compte : " + e.getMessage());
+            return false;
+        }
+    }
+
  }

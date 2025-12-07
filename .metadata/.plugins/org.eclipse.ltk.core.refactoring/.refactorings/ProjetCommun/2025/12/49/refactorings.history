@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;ProjetCommun/src/ressource/fxml/inscrire.fxml&apos; to &apos;creerCompte.fxml&apos;" description="Rename resource &apos;inscrire.fxml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/ressource/fxml/inscrire.fxml" name="creerCompte.fxml" stamp="1765111760009" updateReferences="true"/>
+</session>

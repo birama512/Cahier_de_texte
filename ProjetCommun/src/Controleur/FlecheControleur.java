@@ -12,15 +12,19 @@ public class FlecheControleur {
     @FXML private Button nextButton;
 
     private LoginControleur loginControleur;
+    private CreerCompteControleur creerCompteControleur;
     private MotDePasseOublieControleur motDePasseOublieControleur;
     public void setMotDePasseOublieControleur(MotDePasseOublieControleur motDePasseOublieControleur) {
         this.motDePasseOublieControleur = motDePasseOublieControleur;
+    }
+    public void setCreerCompteControleur(CreerCompteControleur creerCompteControleur) {
+        this.creerCompteControleur = creerCompteControleur;
     }
     public void setLoginControleur(LoginControleur loginControleur) {
         this.loginControleur = loginControleur;
     }
     @FXML
-    public void initialize() {
+    public void initialize(){
         backButton.setOnAction(this::Back);
         nextButton.setOnAction(this::Next);
     }
@@ -30,6 +34,8 @@ public class FlecheControleur {
             loginControleur.pageprecedante();  
         }else if(motDePasseOublieControleur != null){
         	motDePasseOublieControleur.pageprecedante();
+        }else if(creerCompteControleur !=null) {
+        	creerCompteControleur.pageprecedante();
         }
     }
 
@@ -38,6 +44,8 @@ public class FlecheControleur {
             loginControleur.pagesuivante(); 
         }else if (motDePasseOublieControleur != null) {
         	motDePasseOublieControleur.pagesuivante();
+        }else if(creerCompteControleur !=null) {
+        	creerCompteControleur.pagesuivante();
         }
     }
 }

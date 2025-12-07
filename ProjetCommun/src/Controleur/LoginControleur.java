@@ -6,6 +6,7 @@ import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
 import javafx.scene.control.CheckBox;
+import javafx.scene.control.Hyperlink;
 import javafx.scene.control.Label;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
@@ -32,7 +33,7 @@ public class LoginControleur{
     @FXML private Button ConnectionButton;
     @FXML private Label errorLabel;
     @FXML private Button motDePasseOublieButton;
-    @FXML private Button creerCompteButton;
+    @FXML private Hyperlink creerCompteButton;
     @FXML private AnchorPane root;
     @FXML private CheckBox rememberMeCheckBox;
     private Preferences preferences=Preferences.userNodeForPackage(LoginControleur.class);
@@ -80,6 +81,7 @@ public class LoginControleur{
 
     public void initialize() {
         ConnectionButton.setOnAction(event -> verifierConnexion());
+        creerCompteButton.setOnAction(event->creerCompte());
         motDePasseOublieButton.setOnAction(event -> motDePasseOublie());
         emailField.prefWidthProperty().bind(root.widthProperty().multiply(0.25));
         passwordField.prefWidthProperty().bind(root.widthProperty().multiply(0.25));
@@ -167,6 +169,21 @@ public class LoginControleur{
             errorLabel.setText("Email ou mot de passe incorrect.");
             return;
         }
+    }
+    @FXML
+    private void creerCompte() {
+    	try {
+    		FXMLLoader loader = new FXMLLoader(getClass().getResource("/fxml/creerCompte.fxml"));
+    		Parent root=loader.load();
+    		Stage stage = (Stage) errorLabel.getScene().getWindow();
+            stage.setScene(new Scene(root,1500,1000));
+            stage.setTitle("Créer un compte");
+            stage.centerOnScreen();
+            stage.show();
+    	}catch (IOException e) {
+    		e.printStackTrace();
+    		errorLabel.setText("Erreur lors du chargement de la page de création de compte");
+    	}
     }
     private void motDePasseOublie() {
         try {
